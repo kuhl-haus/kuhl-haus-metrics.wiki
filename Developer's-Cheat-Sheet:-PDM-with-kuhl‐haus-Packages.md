@@ -97,7 +97,7 @@ pdm run -A pytest
 pdm run -p bedrock-api pytest
 
 # Update all packages
-pdm update -A
+pdm update --update-all
 
 # Install only dev dependencies
 pdm install -d
@@ -112,6 +112,9 @@ Bash
 ```
 # Test current package
 pdm run pytest
+
+# Test package with coverage
+pdm run pytest --cov=kuhl_haus.metrics --cov-report=html tests -v
 
 # Run with specific arguments
 pdm run pytest -xvs tests/
